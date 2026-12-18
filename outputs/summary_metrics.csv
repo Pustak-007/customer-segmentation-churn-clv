@@ -1,0 +1,18 @@
+metric,value
+Customers simulated,15000
+Transactions,935718
+Customers in segmentation snapshot (bought in last 180 days),8271
+Active customers scored (bought in last 45 days),6573
+"Churn rate, training snapshot",0.07446954140999315
+"Churn rate, test snapshot",0.07728586642324661
+K-Means clusters (k),5
+Chosen churn model,Histogram gradient boosting (tuned)
+Out-of-time test AUC,0.8817109269008315
+Out-of-time PR-AUC,0.5922255567128587
+Top-decile lift,5.997549840844362
+Share of churners in riskiest 20%,0.765748031496063
+"CLV check: Spearman(predicted, actual next-quarter margin)",0.8186584771231181
+CLV check: predicted / actual next-quarter margin,1.1322781020423558
+Top 20% by CLV: share of next-quarter margin,0.4560024195629243
+Customers targeted by rules,1108
+Value at risk among targeted (HKD),1739888.97

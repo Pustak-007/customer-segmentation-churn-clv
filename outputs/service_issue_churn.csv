@@ -1,0 +1,5 @@
+shopper_type,issue_status,customers,churn_rate_next_90d
+mainly in store,no recent issue,5148,0.076
+mainly in store,service issue in last 90 days,350,0.1457
+online-heavy (25%+ of trips online),no recent issue,945,0.0519
+online-heavy (25%+ of trips online),service issue in last 90 days,130,0.1308
