@@ -1,0 +1,18 @@
+# generated data (re-create with: python scripts/run_all.py)
+data/raw/
+data/loyalty.db
+*.db
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.xlsx
+~$*.pptx
