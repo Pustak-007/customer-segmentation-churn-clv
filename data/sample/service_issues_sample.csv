@@ -1,0 +1,2001 @@
+customer_id,issue_date,issue_type
+C03891,2024-01-01,billing
+C05773,2024-01-01,billing
+C02176,2024-01-01,substitution
+C08764,2024-01-01,store complaint
+C14506,2024-01-01,late delivery
+C09660,2024-01-01,billing
+C06021,2024-01-01,billing
+C01230,2024-01-01,late delivery
+C00132,2024-01-01,late delivery
+C11379,2024-01-01,missing items
+C10502,2024-01-01,store complaint
+C05595,2024-01-01,missing items
+C12068,2024-01-02,substitution
+C07915,2024-01-02,missing items
+C05819,2024-01-02,substitution
+C10373,2024-01-02,late delivery
+C04656,2024-01-02,missing items
+C02245,2024-01-02,store complaint
+C01781,2024-01-02,missing items
+C04826,2024-01-02,store complaint
+C07329,2024-01-02,substitution
+C13456,2024-01-02,late delivery
+C03781,2024-01-02,store complaint
+C11953,2024-01-02,store complaint
+C06908,2024-01-02,late delivery
+C03597,2024-01-02,store complaint
+C13570,2024-01-02,late delivery
+C09929,2024-01-02,store complaint
+C11133,2024-01-02,substitution
+C00984,2024-01-03,missing items
+C11264,2024-01-03,late delivery
+C05008,2024-01-03,missing items
+C14055,2024-01-03,missing items
+C01240,2024-01-03,substitution
+C03880,2024-01-03,substitution
+C13051,2024-01-03,substitution
+C09487,2024-01-03,missing items
+C00065,2024-01-03,store complaint
+C06936,2024-01-03,billing
+C10341,2024-01-04,missing items
+C08420,2024-01-04,missing items
+C05973,2024-01-04,late delivery
+C10551,2024-01-04,billing
+C13862,2024-01-04,late delivery
+C07871,2024-01-04,substitution
+C12265,2024-01-04,substitution
+C02221,2024-01-04,late delivery
+C02818,2024-01-04,late delivery
+C01574,2024-01-04,late delivery
+C02133,2024-01-04,late delivery
+C13701,2024-01-04,store complaint
+C00088,2024-01-04,late delivery
+C13263,2024-01-04,late delivery
+C02015,2024-01-05,substitution
+C11512,2024-01-05,late delivery
+C05795,2024-01-05,late delivery
+C08539,2024-01-05,late delivery
+C13508,2024-01-05,billing
+C08303,2024-01-05,late delivery
+C07817,2024-01-05,late delivery
+C04557,2024-01-05,missing items
+C09144,2024-01-05,late delivery
+C00750,2024-01-05,store complaint
+C02545,2024-01-05,billing
+C13948,2024-01-06,late delivery
+C06255,2024-01-06,store complaint
+C07710,2024-01-06,billing
+C11415,2024-01-06,substitution
+C08181,2024-01-06,missing items
+C04441,2024-01-06,missing items
+C04462,2024-01-06,late delivery
+C09968,2024-01-07,store complaint
+C10012,2024-01-07,late delivery
+C04813,2024-01-07,missing items
+C03472,2024-01-07,billing
+C06526,2024-01-07,missing items
+C12715,2024-01-07,store complaint
+C06199,2024-01-07,missing items
+C08055,2024-01-07,late delivery
+C07362,2024-01-07,substitution
+C06086,2024-01-07,store complaint
+C00366,2024-01-07,missing items
+C12754,2024-01-07,store complaint
+C09372,2024-01-07,late delivery
+C11823,2024-01-07,late delivery
+C00390,2024-01-08,missing items
+C14129,2024-01-08,missing items
+C01017,2024-01-08,billing
+C00703,2024-01-08,missing items
+C14348,2024-01-08,substitution
+C14066,2024-01-08,store complaint
+C05247,2024-01-08,missing items
+C03397,2024-01-08,missing items
+C10198,2024-01-08,store complaint
+C01889,2024-01-08,substitution
+C09883,2024-01-08,late delivery
+C11070,2024-01-08,store complaint
+C02428,2024-01-08,substitution
+C13792,2024-01-08,store complaint
+C07330,2024-01-09,late delivery
+C09459,2024-01-09,substitution
+C10945,2024-01-09,missing items
+C12218,2024-01-09,late delivery
+C11018,2024-01-09,store complaint
+C12124,2024-01-09,late delivery
+C10954,2024-01-09,missing items
+C00652,2024-01-10,store complaint
+C12077,2024-01-10,late delivery
+C04285,2024-01-10,store complaint
+C00737,2024-01-10,billing
+C10408,2024-01-10,substitution
+C11022,2024-01-10,store complaint
+C08599,2024-01-10,store complaint
+C06126,2024-01-10,missing items
+C08221,2024-01-10,substitution
+C09771,2024-01-10,store complaint
+C01197,2024-01-10,late delivery
+C04996,2024-01-10,substitution
+C06575,2024-01-10,billing
+C01217,2024-01-10,late delivery
+C07112,2024-01-10,substitution
+C01250,2024-01-10,late delivery
+C02501,2024-01-11,store complaint
+C03840,2024-01-11,substitution
+C06372,2024-01-11,missing items
+C11712,2024-01-11,store complaint
+C00923,2024-01-11,billing
+C00128,2024-01-11,late delivery
+C14836,2024-01-11,substitution
+C11843,2024-01-12,store complaint
+C07548,2024-01-12,substitution
+C03129,2024-01-12,missing items
+C08069,2024-01-12,store complaint
+C06723,2024-01-12,substitution
+C13028,2024-01-12,missing items
+C10132,2024-01-12,late delivery
+C04352,2024-01-12,late delivery
+C11751,2024-01-12,billing
+C02886,2024-01-12,billing
+C14592,2024-01-13,missing items
+C14525,2024-01-13,missing items
+C11886,2024-01-13,substitution
+C05687,2024-01-13,missing items
+C07973,2024-01-13,billing
+C06703,2024-01-13,late delivery
+C14661,2024-01-13,missing items
+C10222,2024-01-14,billing
+C04756,2024-01-14,late delivery
+C08147,2024-01-14,store complaint
+C04608,2024-01-14,store complaint
+C09520,2024-01-14,substitution
+C02037,2024-01-14,substitution
+C07133,2024-01-14,missing items
+C05951,2024-01-14,late delivery
+C03935,2024-01-15,store complaint
+C03232,2024-01-15,late delivery
+C06033,2024-01-15,missing items
+C09441,2024-01-15,store complaint
+C00993,2024-01-15,missing items
+C12609,2024-01-15,missing items
+C02487,2024-01-15,late delivery
+C00284,2024-01-15,substitution
+C07184,2024-01-15,late delivery
+C00277,2024-01-15,store complaint
+C08599,2024-01-15,late delivery
+C07461,2024-01-15,missing items
+C14597,2024-01-16,billing
+C08822,2024-01-16,substitution
+C00822,2024-01-16,store complaint
+C05850,2024-01-16,late delivery
+C07759,2024-01-16,missing items
+C00931,2024-01-16,missing items
+C04600,2024-01-16,substitution
+C14309,2024-01-16,billing
+C06771,2024-01-16,late delivery
+C09122,2024-01-16,substitution
+C04727,2024-01-17,substitution
+C03178,2024-01-17,late delivery
+C10965,2024-01-17,late delivery
+C01667,2024-01-17,late delivery
+C02307,2024-01-18,missing items
+C01170,2024-01-18,missing items
+C01825,2024-01-18,store complaint
+C10015,2024-01-18,store complaint
+C09480,2024-01-18,store complaint
+C00979,2024-01-18,late delivery
+C11397,2024-01-18,store complaint
+C09847,2024-01-18,missing items
+C11061,2024-01-19,billing
+C10963,2024-01-19,substitution
+C00401,2024-01-19,store complaint
+C09736,2024-01-20,late delivery
+C10639,2024-01-20,store complaint
+C04976,2024-01-20,substitution
+C08866,2024-01-20,store complaint
+C01782,2024-01-20,late delivery
+C10221,2024-01-20,billing
+C05205,2024-01-20,late delivery
+C07696,2024-01-20,substitution
+C00258,2024-01-20,late delivery
+C10867,2024-01-20,missing items
+C07697,2024-01-20,late delivery
+C10656,2024-01-21,missing items
+C04048,2024-01-21,substitution
+C04648,2024-01-21,store complaint
+C01746,2024-01-21,billing
+C04235,2024-01-21,late delivery
+C13912,2024-01-21,late delivery
+C03884,2024-01-21,store complaint
+C11994,2024-01-21,store complaint
+C06253,2024-01-21,late delivery
+C06914,2024-01-21,missing items
+C14216,2024-01-22,store complaint
+C03398,2024-01-22,late delivery
+C06059,2024-01-22,substitution
+C09562,2024-01-22,late delivery
+C06766,2024-01-22,substitution
+C12403,2024-01-22,store complaint
+C09909,2024-01-22,billing
+C05111,2024-01-22,missing items
+C00513,2024-01-22,substitution
+C08064,2024-01-22,substitution
+C11981,2024-01-22,missing items
+C09104,2024-01-22,missing items
+C01875,2024-01-22,substitution
+C03788,2024-01-22,billing
+C12191,2024-01-22,store complaint
+C03262,2024-01-22,missing items
+C00441,2024-01-22,billing
+C11886,2024-01-23,store complaint
+C08149,2024-01-23,missing items
+C14654,2024-01-23,late delivery
+C00726,2024-01-23,missing items
+C12605,2024-01-23,missing items
+C09488,2024-01-23,billing
+C02337,2024-01-23,substitution
+C08654,2024-01-23,substitution
+C11528,2024-01-23,late delivery
+C08777,2024-01-23,billing
+C01544,2024-01-23,late delivery
+C07783,2024-01-23,missing items
+C04032,2024-01-23,missing items
+C10823,2024-01-23,store complaint
+C14856,2024-01-24,missing items
+C07591,2024-01-24,late delivery
+C01837,2024-01-24,substitution
+C02820,2024-01-24,substitution
+C10906,2024-01-24,substitution
+C00720,2024-01-24,missing items
+C05980,2024-01-24,missing items
+C04307,2024-01-24,late delivery
+C13441,2024-01-25,missing items
+C14899,2024-01-25,late delivery
+C14568,2024-01-25,missing items
+C08158,2024-01-25,missing items
+C04659,2024-01-25,substitution
+C10080,2024-01-26,late delivery
+C04711,2024-01-26,store complaint
+C12238,2024-01-26,billing
+C05215,2024-01-26,substitution
+C00902,2024-01-26,store complaint
+C01464,2024-01-26,missing items
+C12124,2024-01-26,substitution
+C04501,2024-01-26,missing items
+C03885,2024-01-27,store complaint
+C13716,2024-01-27,substitution
+C06722,2024-01-27,late delivery
+C11990,2024-01-27,substitution
+C04377,2024-01-27,missing items
+C06576,2024-01-27,substitution
+C01157,2024-01-27,missing items
+C00906,2024-01-27,missing items
+C13699,2024-01-27,store complaint
+C02386,2024-01-27,missing items
+C13136,2024-01-27,store complaint
+C01749,2024-01-27,late delivery
+C07059,2024-01-28,store complaint
+C01240,2024-01-28,store complaint
+C07229,2024-01-28,missing items
+C11485,2024-01-28,late delivery
+C14962,2024-01-28,late delivery
+C08705,2024-01-28,late delivery
+C13846,2024-01-28,store complaint
+C12377,2024-01-28,missing items
+C13206,2024-01-28,late delivery
+C08874,2024-01-28,missing items
+C00074,2024-01-28,substitution
+C06663,2024-01-28,substitution
+C03851,2024-01-28,billing
+C09219,2024-01-29,substitution
+C06007,2024-01-29,late delivery
+C13877,2024-01-29,substitution
+C08932,2024-01-29,store complaint
+C10734,2024-01-29,substitution
+C03706,2024-01-29,billing
+C07052,2024-01-29,late delivery
+C12518,2024-01-29,late delivery
+C07789,2024-01-29,substitution
+C07667,2024-01-30,late delivery
+C05199,2024-01-30,late delivery
+C04574,2024-01-30,late delivery
+C03468,2024-01-30,missing items
+C13452,2024-01-30,missing items
+C13523,2024-01-30,substitution
+C09496,2024-01-30,missing items
+C07581,2024-01-30,substitution
+C07366,2024-01-30,late delivery
+C09580,2024-01-30,missing items
+C09359,2024-01-30,late delivery
+C06325,2024-01-30,missing items
+C06562,2024-01-30,billing
+C11342,2024-01-31,store complaint
+C02014,2024-01-31,missing items
+C12288,2024-01-31,substitution
+C04401,2024-01-31,late delivery
+C10920,2024-01-31,missing items
+C11101,2024-02-01,store complaint
+C02473,2024-02-01,substitution
+C01225,2024-02-01,late delivery
+C05338,2024-02-01,missing items
+C08863,2024-02-01,missing items
+C14884,2024-02-01,late delivery
+C12037,2024-02-01,late delivery
+C03028,2024-02-02,missing items
+C13815,2024-02-02,store complaint
+C09168,2024-02-02,late delivery
+C04046,2024-02-02,missing items
+C00514,2024-02-02,late delivery
+C08654,2024-02-02,substitution
+C14883,2024-02-02,late delivery
+C12878,2024-02-02,late delivery
+C11875,2024-02-02,late delivery
+C13505,2024-02-02,missing items
+C12919,2024-02-02,store complaint
+C01316,2024-02-03,substitution
+C02246,2024-02-03,late delivery
+C01089,2024-02-03,missing items
+C03995,2024-02-03,late delivery
+C06003,2024-02-03,late delivery
+C03102,2024-02-03,missing items
+C01264,2024-02-03,store complaint
+C11422,2024-02-03,billing
+C10632,2024-02-03,missing items
+C06000,2024-02-03,store complaint
+C13343,2024-02-03,store complaint
+C05717,2024-02-04,missing items
+C14112,2024-02-04,billing
+C10901,2024-02-04,substitution
+C08819,2024-02-04,store complaint
+C12464,2024-02-04,late delivery
+C07344,2024-02-04,billing
+C13007,2024-02-05,substitution
+C01213,2024-02-05,billing
+C02533,2024-02-05,store complaint
+C13753,2024-02-05,substitution
+C05875,2024-02-05,billing
+C11156,2024-02-05,substitution
+C02844,2024-02-05,substitution
+C12989,2024-02-05,late delivery
+C04300,2024-02-05,substitution
+C06962,2024-02-05,late delivery
+C03496,2024-02-05,late delivery
+C06879,2024-02-05,late delivery
+C01747,2024-02-05,missing items
+C14047,2024-02-05,late delivery
+C13050,2024-02-06,late delivery
+C05963,2024-02-06,late delivery
+C05594,2024-02-06,missing items
+C09954,2024-02-06,store complaint
+C10085,2024-02-06,missing items
+C12055,2024-02-06,missing items
+C08485,2024-02-06,substitution
+C05734,2024-02-06,late delivery
+C13157,2024-02-07,billing
+C01842,2024-02-07,missing items
+C13531,2024-02-07,billing
+C03827,2024-02-07,late delivery
+C14629,2024-02-07,late delivery
+C02890,2024-02-07,late delivery
+C11375,2024-02-07,billing
+C06674,2024-02-07,missing items
+C10516,2024-02-08,missing items
+C13529,2024-02-08,store complaint
+C00923,2024-02-08,missing items
+C00295,2024-02-08,missing items
+C10011,2024-02-08,missing items
+C07842,2024-02-09,missing items
+C02186,2024-02-09,late delivery
+C14385,2024-02-09,substitution
+C03032,2024-02-09,late delivery
+C09673,2024-02-09,substitution
+C04766,2024-02-09,billing
+C09026,2024-02-10,missing items
+C10761,2024-02-10,late delivery
+C10444,2024-02-10,late delivery
+C13524,2024-02-10,missing items
+C07283,2024-02-10,substitution
+C07016,2024-02-10,late delivery
+C10302,2024-02-10,missing items
+C11522,2024-02-10,store complaint
+C03464,2024-02-11,store complaint
+C08021,2024-02-11,late delivery
+C13543,2024-02-11,substitution
+C01543,2024-02-11,late delivery
+C01998,2024-02-11,substitution
+C10186,2024-02-12,substitution
+C14134,2024-02-12,missing items
+C07127,2024-02-12,store complaint
+C07251,2024-02-12,missing items
+C05919,2024-02-12,billing
+C10393,2024-02-12,missing items
+C08081,2024-02-12,late delivery
+C00449,2024-02-12,substitution
+C09647,2024-02-12,missing items
+C03668,2024-02-12,late delivery
+C02844,2024-02-12,store complaint
+C09952,2024-02-12,store complaint
+C10936,2024-02-13,missing items
+C12510,2024-02-13,late delivery
+C12823,2024-02-13,missing items
+C06781,2024-02-13,late delivery
+C11836,2024-02-13,substitution
+C05005,2024-02-13,substitution
+C07101,2024-02-13,store complaint
+C08359,2024-02-13,late delivery
+C10903,2024-02-13,late delivery
+C09781,2024-02-14,late delivery
+C13186,2024-02-14,late delivery
+C06796,2024-02-14,missing items
+C05209,2024-02-14,substitution
+C00092,2024-02-14,store complaint
+C09970,2024-02-14,substitution
+C01791,2024-02-14,late delivery
+C04417,2024-02-14,store complaint
+C13161,2024-02-14,substitution
+C11125,2024-02-14,billing
+C06135,2024-02-14,billing
+C14097,2024-02-14,billing
+C14385,2024-02-14,substitution
+C04650,2024-02-15,store complaint
+C01951,2024-02-15,substitution
+C14038,2024-02-15,late delivery
+C00339,2024-02-15,substitution
+C10826,2024-02-15,missing items
+C04604,2024-02-15,missing items
+C12055,2024-02-15,late delivery
+C03901,2024-02-15,substitution
+C10142,2024-02-15,missing items
+C13128,2024-02-15,late delivery
+C06159,2024-02-16,late delivery
+C10644,2024-02-16,missing items
+C14210,2024-02-16,store complaint
+C06395,2024-02-16,billing
+C02854,2024-02-16,substitution
+C12061,2024-02-16,substitution
+C02366,2024-02-17,late delivery
+C10621,2024-02-17,billing
+C06427,2024-02-17,store complaint
+C01057,2024-02-17,missing items
+C06468,2024-02-17,store complaint
+C07618,2024-02-17,late delivery
+C08640,2024-02-17,store complaint
+C04471,2024-02-18,store complaint
+C12882,2024-02-18,billing
+C02906,2024-02-18,missing items
+C13854,2024-02-18,missing items
+C01504,2024-02-18,substitution
+C14325,2024-02-18,late delivery
+C00291,2024-02-18,late delivery
+C05544,2024-02-18,late delivery
+C12669,2024-02-18,missing items
+C10107,2024-02-18,substitution
+C12062,2024-02-19,store complaint
+C11269,2024-02-19,substitution
+C06795,2024-02-19,billing
+C12017,2024-02-19,missing items
+C06221,2024-02-19,late delivery
+C06432,2024-02-19,billing
+C07339,2024-02-19,billing
+C02546,2024-02-19,late delivery
+C13814,2024-02-19,substitution
+C09004,2024-02-19,late delivery
+C08228,2024-02-20,late delivery
+C10812,2024-02-20,substitution
+C01696,2024-02-20,store complaint
+C05375,2024-02-20,late delivery
+C14926,2024-02-20,store complaint
+C09349,2024-02-20,substitution
+C05787,2024-02-20,billing
+C13000,2024-02-20,store complaint
+C10895,2024-02-20,store complaint
+C09862,2024-02-20,billing
+C07822,2024-02-20,late delivery
+C03690,2024-02-20,late delivery
+C01709,2024-02-20,store complaint
+C00291,2024-02-21,substitution
+C14164,2024-02-21,substitution
+C03247,2024-02-21,billing
+C00054,2024-02-21,substitution
+C09296,2024-02-21,late delivery
+C05310,2024-02-21,late delivery
+C03679,2024-02-21,substitution
+C07671,2024-02-21,missing items
+C01111,2024-02-21,late delivery
+C08172,2024-02-21,late delivery
+C00917,2024-02-21,billing
+C12869,2024-02-21,late delivery
+C14516,2024-02-22,late delivery
+C03396,2024-02-22,substitution
+C10964,2024-02-22,billing
+C00016,2024-02-22,billing
+C09498,2024-02-22,store complaint
+C14380,2024-02-23,billing
+C04550,2024-02-23,late delivery
+C14791,2024-02-23,missing items
+C10932,2024-02-23,late delivery
+C14471,2024-02-23,late delivery
+C04222,2024-02-23,late delivery
+C09793,2024-02-23,late delivery
+C04816,2024-02-23,late delivery
+C12141,2024-02-23,missing items
+C09586,2024-02-24,late delivery
+C02831,2024-02-24,missing items
+C05257,2024-02-24,substitution
+C11932,2024-02-24,billing
+C07324,2024-02-24,substitution
+C01041,2024-02-24,store complaint
+C04413,2024-02-24,substitution
+C10626,2024-02-24,substitution
+C05074,2024-02-24,substitution
+C07271,2024-02-25,substitution
+C09107,2024-02-25,substitution
+C10857,2024-02-25,late delivery
+C09353,2024-02-25,late delivery
+C10070,2024-02-25,late delivery
+C14653,2024-02-25,store complaint
+C01710,2024-02-25,substitution
+C10714,2024-02-25,billing
+C07645,2024-02-25,substitution
+C07864,2024-02-25,missing items
+C12669,2024-02-25,late delivery
+C01347,2024-02-25,late delivery
+C09944,2024-02-26,store complaint
+C13561,2024-02-26,store complaint
+C05869,2024-02-26,missing items
+C14592,2024-02-26,substitution
+C14946,2024-02-26,substitution
+C06620,2024-02-26,store complaint
+C09087,2024-02-26,missing items
+C01026,2024-02-26,substitution
+C01709,2024-02-27,missing items
+C00470,2024-02-27,store complaint
+C13265,2024-02-27,missing items
+C11590,2024-02-27,billing
+C13865,2024-02-27,substitution
+C05288,2024-02-27,substitution
+C11555,2024-02-27,store complaint
+C11358,2024-02-27,late delivery
+C02818,2024-02-27,billing
+C11221,2024-02-27,billing
+C11580,2024-02-27,substitution
+C06878,2024-02-27,missing items
+C11816,2024-02-27,substitution
+C04580,2024-02-27,late delivery
+C08587,2024-02-28,billing
+C03873,2024-02-28,missing items
+C09844,2024-02-28,billing
+C07300,2024-02-28,late delivery
+C02443,2024-02-28,late delivery
+C14394,2024-02-28,substitution
+C11901,2024-02-28,late delivery
+C03476,2024-02-28,missing items
+C14501,2024-02-28,store complaint
+C01324,2024-02-28,missing items
+C08873,2024-02-28,late delivery
+C10878,2024-02-28,missing items
+C09883,2024-02-28,missing items
+C01926,2024-02-28,substitution
+C08825,2024-02-28,missing items
+C08979,2024-02-28,late delivery
+C13814,2024-02-29,late delivery
+C01195,2024-02-29,late delivery
+C11393,2024-02-29,substitution
+C10602,2024-02-29,missing items
+C04004,2024-02-29,substitution
+C03528,2024-03-01,substitution
+C00981,2024-03-01,substitution
+C08696,2024-03-01,billing
+C13239,2024-03-01,store complaint
+C13614,2024-03-01,late delivery
+C10303,2024-03-01,store complaint
+C08506,2024-03-01,substitution
+C14609,2024-03-01,missing items
+C04419,2024-03-01,substitution
+C05549,2024-03-01,late delivery
+C00201,2024-03-01,substitution
+C12100,2024-03-01,substitution
+C06742,2024-03-01,store complaint
+C12044,2024-03-02,substitution
+C09401,2024-03-02,late delivery
+C11779,2024-03-02,store complaint
+C12717,2024-03-02,missing items
+C05613,2024-03-02,missing items
+C05731,2024-03-02,store complaint
+C10591,2024-03-02,late delivery
+C10987,2024-03-02,substitution
+C07804,2024-03-02,substitution
+C08922,2024-03-03,missing items
+C00205,2024-03-03,late delivery
+C10754,2024-03-03,late delivery
+C09244,2024-03-03,substitution
+C08564,2024-03-03,substitution
+C00464,2024-03-03,store complaint
+C05530,2024-03-03,missing items
+C08942,2024-03-03,late delivery
+C08417,2024-03-03,substitution
+C08697,2024-03-03,late delivery
+C03611,2024-03-03,late delivery
+C04735,2024-03-04,late delivery
+C02777,2024-03-04,late delivery
+C14550,2024-03-04,missing items
+C07880,2024-03-04,late delivery
+C14768,2024-03-04,late delivery
+C04587,2024-03-04,store complaint
+C06482,2024-03-04,store complaint
+C04183,2024-03-04,billing
+C12694,2024-03-04,substitution
+C05259,2024-03-04,late delivery
+C13666,2024-03-05,missing items
+C00508,2024-03-05,store complaint
+C07338,2024-03-05,late delivery
+C10321,2024-03-05,missing items
+C10304,2024-03-05,store complaint
+C12864,2024-03-05,missing items
+C00759,2024-03-05,late delivery
+C04943,2024-03-05,missing items
+C06728,2024-03-05,store complaint
+C14380,2024-03-05,substitution
+C06003,2024-03-05,missing items
+C06616,2024-03-05,substitution
+C12135,2024-03-06,missing items
+C09950,2024-03-06,missing items
+C06945,2024-03-06,billing
+C06635,2024-03-06,late delivery
+C06484,2024-03-06,late delivery
+C01026,2024-03-06,missing items
+C04490,2024-03-06,late delivery
+C05087,2024-03-06,store complaint
+C01504,2024-03-06,substitution
+C10615,2024-03-06,store complaint
+C06609,2024-03-06,late delivery
+C03584,2024-03-06,late delivery
+C09590,2024-03-07,late delivery
+C02054,2024-03-07,store complaint
+C12940,2024-03-07,missing items
+C04549,2024-03-07,missing items
+C09499,2024-03-07,missing items
+C12600,2024-03-08,substitution
+C07209,2024-03-08,late delivery
+C05731,2024-03-08,late delivery
+C03611,2024-03-08,missing items
+C06144,2024-03-08,billing
+C02531,2024-03-08,missing items
+C07910,2024-03-08,late delivery
+C05198,2024-03-08,missing items
+C01309,2024-03-08,missing items
+C05375,2024-03-08,late delivery
+C14137,2024-03-08,missing items
+C06221,2024-03-08,missing items
+C05800,2024-03-09,missing items
+C14845,2024-03-09,store complaint
+C03804,2024-03-09,store complaint
+C10442,2024-03-09,substitution
+C04417,2024-03-09,late delivery
+C00083,2024-03-09,billing
+C12574,2024-03-09,missing items
+C09110,2024-03-09,store complaint
+C08978,2024-03-10,missing items
+C12921,2024-03-10,missing items
+C02126,2024-03-10,missing items
+C00904,2024-03-10,missing items
+C10429,2024-03-10,store complaint
+C12264,2024-03-10,missing items
+C06674,2024-03-10,substitution
+C04135,2024-03-10,late delivery
+C12324,2024-03-10,store complaint
+C12596,2024-03-11,late delivery
+C00885,2024-03-11,billing
+C04114,2024-03-11,store complaint
+C07468,2024-03-11,substitution
+C10614,2024-03-11,late delivery
+C04370,2024-03-11,late delivery
+C05059,2024-03-11,store complaint
+C08260,2024-03-11,late delivery
+C14584,2024-03-11,missing items
+C02112,2024-03-11,late delivery
+C11821,2024-03-11,missing items
+C03901,2024-03-11,store complaint
+C06616,2024-03-12,missing items
+C07107,2024-03-12,substitution
+C08834,2024-03-12,store complaint
+C12266,2024-03-12,substitution
+C11454,2024-03-12,late delivery
+C05538,2024-03-12,substitution
+C04029,2024-03-12,late delivery
+C13517,2024-03-12,late delivery
+C10359,2024-03-12,late delivery
+C05488,2024-03-13,substitution
+C13772,2024-03-13,store complaint
+C06358,2024-03-13,substitution
+C02921,2024-03-13,late delivery
+C01054,2024-03-13,missing items
+C06717,2024-03-13,store complaint
+C01416,2024-03-13,substitution
+C01493,2024-03-13,missing items
+C11090,2024-03-13,substitution
+C01432,2024-03-13,missing items
+C07255,2024-03-14,substitution
+C01524,2024-03-14,store complaint
+C07085,2024-03-14,late delivery
+C12414,2024-03-14,missing items
+C00069,2024-03-14,late delivery
+C08294,2024-03-14,missing items
+C07710,2024-03-14,late delivery
+C11688,2024-03-14,missing items
+C04789,2024-03-14,late delivery
+C05729,2024-03-14,late delivery
+C02861,2024-03-14,billing
+C04263,2024-03-15,store complaint
+C10289,2024-03-15,late delivery
+C12043,2024-03-15,late delivery
+C02604,2024-03-15,late delivery
+C12484,2024-03-15,billing
+C04827,2024-03-15,late delivery
+C06254,2024-03-15,store complaint
+C09021,2024-03-15,late delivery
+C09760,2024-03-15,missing items
+C08942,2024-03-15,substitution
+C07986,2024-03-16,late delivery
+C07623,2024-03-16,late delivery
+C05732,2024-03-16,late delivery
+C05995,2024-03-16,store complaint
+C02286,2024-03-16,store complaint
+C08339,2024-03-16,missing items
+C10228,2024-03-16,late delivery
+C10031,2024-03-16,late delivery
+C14601,2024-03-16,substitution
+C11845,2024-03-17,late delivery
+C12045,2024-03-17,late delivery
+C01325,2024-03-17,missing items
+C09296,2024-03-17,substitution
+C05354,2024-03-17,store complaint
+C07388,2024-03-17,substitution
+C02877,2024-03-17,billing
+C08821,2024-03-17,late delivery
+C09083,2024-03-17,missing items
+C02456,2024-03-17,substitution
+C04747,2024-03-17,late delivery
+C08781,2024-03-18,missing items
+C10246,2024-03-18,missing items
+C09221,2024-03-18,missing items
+C07249,2024-03-18,missing items
+C10291,2024-03-18,store complaint
+C08273,2024-03-18,billing
+C07635,2024-03-18,missing items
+C00543,2024-03-18,store complaint
+C00443,2024-03-18,late delivery
+C14707,2024-03-18,store complaint
+C13115,2024-03-18,late delivery
+C01792,2024-03-19,store complaint
+C13964,2024-03-19,store complaint
+C00337,2024-03-19,missing items
+C11208,2024-03-19,missing items
+C10431,2024-03-19,late delivery
+C06973,2024-03-19,missing items
+C09823,2024-03-19,store complaint
+C14524,2024-03-20,late delivery
+C14227,2024-03-20,late delivery
+C14433,2024-03-20,late delivery
+C11548,2024-03-20,substitution
+C12044,2024-03-20,billing
+C04205,2024-03-20,missing items
+C11733,2024-03-20,substitution
+C04587,2024-03-20,missing items
+C14355,2024-03-20,billing
+C02104,2024-03-21,missing items
+C05455,2024-03-21,store complaint
+C04951,2024-03-21,missing items
+C13022,2024-03-21,late delivery
+C03025,2024-03-21,substitution
+C09710,2024-03-21,store complaint
+C01186,2024-03-22,billing
+C06100,2024-03-22,late delivery
+C00798,2024-03-22,substitution
+C01112,2024-03-22,billing
+C01999,2024-03-22,missing items
+C14305,2024-03-22,late delivery
+C08061,2024-03-22,store complaint
+C09916,2024-03-22,billing
+C01995,2024-03-23,late delivery
+C00761,2024-03-23,billing
+C14938,2024-03-23,store complaint
+C01170,2024-03-23,late delivery
+C08357,2024-03-23,store complaint
+C01923,2024-03-23,store complaint
+C09726,2024-03-23,store complaint
+C05008,2024-03-23,late delivery
+C14747,2024-03-23,billing
+C04188,2024-03-24,missing items
+C02565,2024-03-24,substitution
+C09378,2024-03-24,substitution
+C14533,2024-03-24,late delivery
+C00571,2024-03-24,store complaint
+C12202,2024-03-24,store complaint
+C10085,2024-03-24,missing items
+C08935,2024-03-24,late delivery
+C05719,2024-03-24,billing
+C02202,2024-03-24,missing items
+C00383,2024-03-24,late delivery
+C13581,2024-03-24,billing
+C13580,2024-03-24,missing items
+C11450,2024-03-24,late delivery
+C13714,2024-03-24,substitution
+C01943,2024-03-24,missing items
+C04210,2024-03-24,substitution
+C04617,2024-03-24,missing items
+C01671,2024-03-25,substitution
+C02606,2024-03-25,substitution
+C13221,2024-03-25,late delivery
+C08469,2024-03-25,substitution
+C09818,2024-03-25,missing items
+C08779,2024-03-25,store complaint
+C12051,2024-03-25,billing
+C01340,2024-03-25,store complaint
+C09878,2024-03-25,missing items
+C13654,2024-03-25,store complaint
+C09139,2024-03-25,late delivery
+C03181,2024-03-25,missing items
+C13849,2024-03-26,store complaint
+C12566,2024-03-26,store complaint
+C13703,2024-03-26,substitution
+C01165,2024-03-26,substitution
+C02475,2024-03-26,late delivery
+C05992,2024-03-26,billing
+C12406,2024-03-26,substitution
+C09528,2024-03-26,late delivery
+C12129,2024-03-27,substitution
+C12477,2024-03-27,store complaint
+C10260,2024-03-27,late delivery
+C00154,2024-03-27,late delivery
+C03022,2024-03-27,substitution
+C03889,2024-03-27,late delivery
+C05302,2024-03-27,late delivery
+C03941,2024-03-28,missing items
+C11556,2024-03-28,missing items
+C10488,2024-03-28,late delivery
+C04745,2024-03-28,store complaint
+C08680,2024-03-28,late delivery
+C03173,2024-03-29,store complaint
+C03318,2024-03-29,store complaint
+C14018,2024-03-29,billing
+C02439,2024-03-29,late delivery
+C06042,2024-03-29,substitution
+C12818,2024-03-29,substitution
+C02528,2024-03-29,substitution
+C04482,2024-03-29,missing items
+C04371,2024-03-29,missing items
+C11360,2024-03-29,late delivery
+C05435,2024-03-29,late delivery
+C03875,2024-03-29,late delivery
+C07472,2024-03-30,billing
+C08905,2024-03-30,missing items
+C03849,2024-03-30,late delivery
+C05528,2024-03-30,late delivery
+C00941,2024-03-30,missing items
+C06486,2024-03-30,late delivery
+C07260,2024-03-30,store complaint
+C14301,2024-03-30,substitution
+C14562,2024-03-30,missing items
+C08660,2024-03-30,store complaint
+C08264,2024-03-30,late delivery
+C07827,2024-03-30,missing items
+C14934,2024-03-31,late delivery
+C08944,2024-03-31,store complaint
+C07340,2024-03-31,missing items
+C00462,2024-03-31,missing items
+C07613,2024-03-31,late delivery
+C09058,2024-03-31,late delivery
+C04838,2024-03-31,billing
+C04413,2024-03-31,late delivery
+C11480,2024-03-31,late delivery
+C03934,2024-03-31,missing items
+C08921,2024-03-31,substitution
+C09973,2024-03-31,missing items
+C07038,2024-04-01,substitution
+C04311,2024-04-01,late delivery
+C07645,2024-04-01,store complaint
+C02748,2024-04-01,missing items
+C03527,2024-04-01,late delivery
+C03097,2024-04-01,missing items
+C08667,2024-04-01,missing items
+C03076,2024-04-01,substitution
+C07978,2024-04-01,late delivery
+C04852,2024-04-01,store complaint
+C06827,2024-04-01,billing
+C10745,2024-04-02,late delivery
+C06064,2024-04-02,missing items
+C14594,2024-04-02,billing
+C00864,2024-04-02,substitution
+C08733,2024-04-02,missing items
+C09308,2024-04-02,substitution
+C00599,2024-04-02,late delivery
+C04259,2024-04-02,substitution
+C11253,2024-04-02,missing items
+C10312,2024-04-02,store complaint
+C09735,2024-04-02,substitution
+C11124,2024-04-02,substitution
+C13867,2024-04-02,late delivery
+C05055,2024-04-03,missing items
+C07140,2024-04-03,substitution
+C09181,2024-04-03,billing
+C14363,2024-04-03,late delivery
+C05157,2024-04-03,late delivery
+C08419,2024-04-03,substitution
+C10192,2024-04-03,late delivery
+C09862,2024-04-03,store complaint
+C10222,2024-04-03,substitution
+C11590,2024-04-03,missing items
+C09320,2024-04-03,billing
+C03480,2024-04-04,late delivery
+C13484,2024-04-04,late delivery
+C06187,2024-04-04,missing items
+C14289,2024-04-04,missing items
+C01982,2024-04-04,store complaint
+C11284,2024-04-04,missing items
+C00544,2024-04-04,missing items
+C14763,2024-04-04,late delivery
+C06337,2024-04-05,late delivery
+C13500,2024-04-05,store complaint
+C04591,2024-04-05,late delivery
+C01886,2024-04-05,store complaint
+C07607,2024-04-05,missing items
+C02505,2024-04-05,substitution
+C00878,2024-04-05,missing items
+C01726,2024-04-05,substitution
+C09406,2024-04-05,substitution
+C05844,2024-04-05,substitution
+C02185,2024-04-05,substitution
+C12537,2024-04-06,late delivery
+C10964,2024-04-06,store complaint
+C08904,2024-04-06,missing items
+C04032,2024-04-06,substitution
+C04326,2024-04-06,late delivery
+C02903,2024-04-06,billing
+C10768,2024-04-06,store complaint
+C05408,2024-04-06,substitution
+C05129,2024-04-06,late delivery
+C10397,2024-04-06,substitution
+C00705,2024-04-06,substitution
+C03837,2024-04-06,late delivery
+C04800,2024-04-06,missing items
+C02291,2024-04-06,billing
+C09251,2024-04-06,missing items
+C08418,2024-04-06,late delivery
+C09822,2024-04-07,missing items
+C05153,2024-04-07,late delivery
+C09139,2024-04-07,missing items
+C07083,2024-04-07,late delivery
+C08794,2024-04-07,substitution
+C14994,2024-04-07,late delivery
+C12189,2024-04-07,missing items
+C11646,2024-04-07,substitution
+C05557,2024-04-07,store complaint
+C14562,2024-04-07,store complaint
+C14361,2024-04-07,missing items
+C04162,2024-04-07,store complaint
+C13449,2024-04-07,late delivery
+C04073,2024-04-07,store complaint
+C02336,2024-04-07,late delivery
+C09097,2024-04-07,substitution
+C12553,2024-04-08,billing
+C04511,2024-04-08,store complaint
+C13948,2024-04-08,store complaint
+C12003,2024-04-08,missing items
+C11428,2024-04-08,late delivery
+C09065,2024-04-08,missing items
+C14616,2024-04-08,store complaint
+C09432,2024-04-08,late delivery
+C07511,2024-04-08,missing items
+C09450,2024-04-08,missing items
+C06335,2024-04-08,late delivery
+C10840,2024-04-09,substitution
+C05194,2024-04-09,missing items
+C07021,2024-04-09,late delivery
+C08677,2024-04-09,billing
+C05791,2024-04-09,missing items
+C09805,2024-04-09,late delivery
+C13855,2024-04-09,late delivery
+C05096,2024-04-09,substitution
+C12067,2024-04-09,late delivery
+C08268,2024-04-09,billing
+C04392,2024-04-10,store complaint
+C11278,2024-04-10,missing items
+C04308,2024-04-10,late delivery
+C14081,2024-04-10,store complaint
+C13555,2024-04-10,missing items
+C06341,2024-04-10,missing items
+C01904,2024-04-11,missing items
+C00188,2024-04-11,late delivery
+C11127,2024-04-11,late delivery
+C04591,2024-04-11,billing
+C12401,2024-04-11,missing items
+C07087,2024-04-11,late delivery
+C09477,2024-04-11,missing items
+C10644,2024-04-11,store complaint
+C03101,2024-04-11,billing
+C07912,2024-04-11,missing items
+C14288,2024-04-12,late delivery
+C00362,2024-04-12,late delivery
+C07775,2024-04-12,substitution
+C09524,2024-04-12,late delivery
+C14612,2024-04-12,store complaint
+C03920,2024-04-12,store complaint
+C10909,2024-04-12,missing items
+C04549,2024-04-12,missing items
+C01957,2024-04-13,substitution
+C10981,2024-04-13,late delivery
+C08746,2024-04-13,billing
+C11260,2024-04-13,late delivery
+C06580,2024-04-13,missing items
+C02676,2024-04-13,missing items
+C09725,2024-04-13,store complaint
+C11740,2024-04-13,late delivery
+C04440,2024-04-13,missing items
+C05742,2024-04-13,store complaint
+C04472,2024-04-13,late delivery
+C06802,2024-04-14,missing items
+C07171,2024-04-14,late delivery
+C08419,2024-04-14,billing
+C09796,2024-04-14,store complaint
+C09869,2024-04-14,missing items
+C12231,2024-04-14,missing items
+C07187,2024-04-14,late delivery
+C05721,2024-04-14,substitution
+C14236,2024-04-15,late delivery
+C07660,2024-04-15,missing items
+C14795,2024-04-15,billing
+C08126,2024-04-15,late delivery
+C08140,2024-04-15,missing items
+C14023,2024-04-15,billing
+C07363,2024-04-15,store complaint
+C00433,2024-04-15,substitution
+C07057,2024-04-15,late delivery
+C13158,2024-04-15,substitution
+C02543,2024-04-15,late delivery
+C11690,2024-04-16,late delivery
+C07775,2024-04-16,missing items
+C06631,2024-04-16,missing items
+C07381,2024-04-16,substitution
+C12271,2024-04-16,late delivery
+C02974,2024-04-17,store complaint
+C05120,2024-04-17,store complaint
+C10445,2024-04-17,missing items
+C05484,2024-04-17,billing
+C04402,2024-04-17,billing
+C10657,2024-04-17,substitution
+C13730,2024-04-17,missing items
+C08736,2024-04-18,billing
+C13803,2024-04-18,late delivery
+C02064,2024-04-18,store complaint
+C02222,2024-04-18,missing items
+C09702,2024-04-18,substitution
+C14646,2024-04-18,late delivery
+C05339,2024-04-18,substitution
+C09005,2024-04-18,substitution
+C01103,2024-04-18,substitution
+C13233,2024-04-18,late delivery
+C10335,2024-04-19,late delivery
+C10375,2024-04-19,substitution
+C07596,2024-04-19,substitution
+C14996,2024-04-19,missing items
+C02968,2024-04-19,substitution
+C07214,2024-04-19,late delivery
+C14592,2024-04-19,store complaint
+C12361,2024-04-19,store complaint
+C12036,2024-04-19,substitution
+C00985,2024-04-19,missing items
+C14908,2024-04-19,substitution
+C09941,2024-04-19,store complaint
+C05960,2024-04-19,billing
+C04596,2024-04-20,substitution
+C00234,2024-04-20,store complaint
+C10630,2024-04-20,substitution
+C05375,2024-04-20,late delivery
+C13142,2024-04-20,substitution
+C02461,2024-04-20,missing items
+C03010,2024-04-20,missing items
+C00186,2024-04-21,late delivery
+C05922,2024-04-21,substitution
+C10231,2024-04-21,missing items
+C12512,2024-04-21,substitution
+C06612,2024-04-22,late delivery
+C05686,2024-04-22,substitution
+C07145,2024-04-22,billing
+C04269,2024-04-22,missing items
+C14162,2024-04-22,late delivery
+C02796,2024-04-22,missing items
+C14380,2024-04-22,substitution
+C02895,2024-04-22,missing items
+C03555,2024-04-23,missing items
+C10241,2024-04-23,substitution
+C04193,2024-04-23,missing items
+C08336,2024-04-23,late delivery
+C10154,2024-04-23,missing items
+C13050,2024-04-24,missing items
+C08275,2024-04-24,late delivery
+C11358,2024-04-24,store complaint
+C00036,2024-04-24,billing
+C01688,2024-04-25,missing items
+C14031,2024-04-25,late delivery
+C03896,2024-04-25,late delivery
+C05574,2024-04-25,missing items
+C03019,2024-04-25,late delivery
+C14502,2024-04-25,store complaint
+C08291,2024-04-25,missing items
+C09328,2024-04-25,billing
+C04798,2024-04-25,missing items
+C03299,2024-04-25,substitution
+C09700,2024-04-26,substitution
+C08174,2024-04-26,late delivery
+C14108,2024-04-26,late delivery
+C05091,2024-04-26,billing
+C00425,2024-04-26,late delivery
+C09376,2024-04-26,late delivery
+C09110,2024-04-27,missing items
+C10076,2024-04-27,billing
+C07412,2024-04-27,substitution
+C04474,2024-04-27,late delivery
+C12481,2024-04-27,substitution
+C09869,2024-04-27,late delivery
+C08256,2024-04-27,substitution
+C11106,2024-04-27,late delivery
+C13159,2024-04-27,store complaint
+C05709,2024-04-27,missing items
+C13006,2024-04-27,late delivery
+C00284,2024-04-27,billing
+C05728,2024-04-28,missing items
+C02585,2024-04-28,billing
+C05991,2024-04-28,missing items
+C06852,2024-04-28,missing items
+C06350,2024-04-28,billing
+C03255,2024-04-28,store complaint
+C12427,2024-04-28,substitution
+C07468,2024-04-29,substitution
+C08966,2024-04-29,substitution
+C12994,2024-04-29,substitution
+C06646,2024-04-29,missing items
+C07803,2024-04-29,missing items
+C06700,2024-04-29,late delivery
+C14836,2024-04-29,billing
+C09096,2024-04-29,store complaint
+C10161,2024-04-29,missing items
+C08877,2024-04-29,late delivery
+C11386,2024-04-29,late delivery
+C00118,2024-04-29,late delivery
+C06980,2024-04-29,late delivery
+C09711,2024-04-29,missing items
+C08830,2024-04-30,missing items
+C07099,2024-04-30,late delivery
+C14419,2024-04-30,missing items
+C03916,2024-04-30,missing items
+C01892,2024-05-01,late delivery
+C01349,2024-05-01,substitution
+C02472,2024-05-01,missing items
+C05981,2024-05-01,missing items
+C13335,2024-05-01,billing
+C07776,2024-05-01,late delivery
+C07001,2024-05-01,missing items
+C05013,2024-05-02,substitution
+C01402,2024-05-02,missing items
+C14598,2024-05-02,missing items
+C05113,2024-05-02,late delivery
+C07019,2024-05-02,billing
+C05128,2024-05-02,billing
+C07543,2024-05-02,substitution
+C02964,2024-05-02,substitution
+C07635,2024-05-02,billing
+C14386,2024-05-02,substitution
+C10295,2024-05-02,substitution
+C05625,2024-05-02,missing items
+C07034,2024-05-02,billing
+C11054,2024-05-02,substitution
+C09993,2024-05-03,late delivery
+C06603,2024-05-03,late delivery
+C12556,2024-05-03,late delivery
+C06327,2024-05-03,late delivery
+C07672,2024-05-03,substitution
+C09247,2024-05-03,substitution
+C13016,2024-05-03,substitution
+C10799,2024-05-03,store complaint
+C03691,2024-05-03,substitution
+C01905,2024-05-03,substitution
+C07454,2024-05-03,store complaint
+C07988,2024-05-03,store complaint
+C04911,2024-05-03,missing items
+C11660,2024-05-04,substitution
+C14227,2024-05-04,late delivery
+C02232,2024-05-04,missing items
+C12938,2024-05-04,missing items
+C01085,2024-05-04,store complaint
+C09991,2024-05-04,store complaint
+C14376,2024-05-04,store complaint
+C03153,2024-05-04,substitution
+C13059,2024-05-05,billing
+C02461,2024-05-05,late delivery
+C13094,2024-05-05,store complaint
+C01993,2024-05-05,late delivery
+C02540,2024-05-05,store complaint
+C11758,2024-05-05,billing
+C03797,2024-05-05,billing
+C06033,2024-05-05,substitution
+C12084,2024-05-05,missing items
+C00366,2024-05-05,store complaint
+C01150,2024-05-05,store complaint
+C09148,2024-05-06,late delivery
+C05733,2024-05-06,missing items
+C05732,2024-05-06,billing
+C07172,2024-05-06,missing items
+C01955,2024-05-06,late delivery
+C10287,2024-05-06,billing
+C00279,2024-05-06,missing items
+C10025,2024-05-06,billing
+C13365,2024-05-06,store complaint
+C05873,2024-05-06,substitution
+C10997,2024-05-06,billing
+C03138,2024-05-07,missing items
+C13570,2024-05-07,missing items
+C14136,2024-05-08,late delivery
+C02369,2024-05-08,store complaint
+C09778,2024-05-08,late delivery
+C12616,2024-05-08,substitution
+C07571,2024-05-08,late delivery
+C08463,2024-05-08,substitution
+C13118,2024-05-09,store complaint
+C06317,2024-05-09,substitution
+C10864,2024-05-09,late delivery
+C10617,2024-05-09,store complaint
+C13245,2024-05-09,missing items
+C03487,2024-05-09,substitution
+C14084,2024-05-09,substitution
+C08589,2024-05-09,substitution
+C06843,2024-05-09,missing items
+C10641,2024-05-10,missing items
+C11092,2024-05-10,missing items
+C14574,2024-05-10,billing
+C03873,2024-05-10,late delivery
+C08782,2024-05-10,substitution
+C00857,2024-05-10,missing items
+C00124,2024-05-10,late delivery
+C03010,2024-05-10,substitution
+C01569,2024-05-10,missing items
+C07952,2024-05-11,late delivery
+C09465,2024-05-11,late delivery
+C04449,2024-05-11,substitution
+C06656,2024-05-11,store complaint
+C11356,2024-05-11,late delivery
+C07113,2024-05-11,substitution
+C13176,2024-05-11,late delivery
+C12770,2024-05-11,missing items
+C13304,2024-05-11,late delivery
+C13807,2024-05-11,substitution
+C01541,2024-05-12,late delivery
+C03137,2024-05-12,billing
+C00074,2024-05-12,missing items
+C08077,2024-05-12,billing
+C00478,2024-05-12,billing
+C02021,2024-05-12,missing items
+C01667,2024-05-12,late delivery
+C07998,2024-05-13,missing items
+C12839,2024-05-13,substitution
+C08015,2024-05-13,missing items
+C10771,2024-05-13,substitution
+C04357,2024-05-13,substitution
+C11033,2024-05-13,billing
+C14026,2024-05-13,billing
+C12403,2024-05-13,store complaint
+C14422,2024-05-13,missing items
+C04747,2024-05-13,substitution
+C14945,2024-05-13,missing items
+C13464,2024-05-13,store complaint
+C06767,2024-05-13,late delivery
+C06972,2024-05-14,substitution
+C00127,2024-05-14,substitution
+C00494,2024-05-14,substitution
+C04171,2024-05-14,late delivery
+C11951,2024-05-14,missing items
+C08640,2024-05-15,late delivery
+C12666,2024-05-15,late delivery
+C08326,2024-05-15,late delivery
+C09273,2024-05-15,missing items
+C08565,2024-05-15,late delivery
+C04999,2024-05-15,missing items
+C06471,2024-05-15,late delivery
+C08422,2024-05-15,missing items
+C02241,2024-05-15,late delivery
+C06477,2024-05-15,store complaint
+C08535,2024-05-15,billing
+C13185,2024-05-15,billing
+C04330,2024-05-16,substitution
+C07164,2024-05-16,late delivery
+C02399,2024-05-16,missing items
+C05072,2024-05-16,substitution
+C11358,2024-05-16,substitution
+C08116,2024-05-17,store complaint
+C03362,2024-05-17,late delivery
+C10734,2024-05-17,late delivery
+C06716,2024-05-17,store complaint
+C12012,2024-05-17,late delivery
+C09450,2024-05-17,late delivery
+C10041,2024-05-17,late delivery
+C09827,2024-05-18,substitution
+C02634,2024-05-18,late delivery
+C02048,2024-05-18,late delivery
+C08037,2024-05-18,billing
+C10563,2024-05-18,store complaint
+C02085,2024-05-18,substitution
+C13090,2024-05-18,missing items
+C01251,2024-05-18,store complaint
+C06527,2024-05-18,missing items
+C11501,2024-05-18,store complaint
+C13572,2024-05-19,late delivery
+C08659,2024-05-19,store complaint
+C11688,2024-05-19,store complaint
+C00705,2024-05-19,late delivery
+C11425,2024-05-19,late delivery
+C12986,2024-05-19,substitution
+C12307,2024-05-19,substitution
+C01217,2024-05-20,late delivery
+C14067,2024-05-20,substitution
+C11022,2024-05-20,store complaint
+C00299,2024-05-20,billing
+C08108,2024-05-20,store complaint
+C13200,2024-05-20,substitution
+C10825,2024-05-20,missing items
+C12908,2024-05-20,missing items
+C07330,2024-05-20,late delivery
+C04224,2024-05-20,missing items
+C00526,2024-05-21,missing items
+C09424,2024-05-21,substitution
+C08464,2024-05-21,missing items
+C09274,2024-05-22,late delivery
+C05340,2024-05-22,late delivery
+C13986,2024-05-22,missing items
+C05947,2024-05-22,missing items
+C11529,2024-05-22,substitution
+C09816,2024-05-22,late delivery
+C04721,2024-05-23,billing
+C02196,2024-05-23,substitution
+C08693,2024-05-23,substitution
+C13164,2024-05-23,missing items
+C02338,2024-05-23,missing items
+C01372,2024-05-23,substitution
+C01472,2024-05-24,missing items
+C10424,2024-05-24,substitution
+C09646,2024-05-24,substitution
+C11559,2024-05-24,late delivery
+C08887,2024-05-24,store complaint
+C11211,2024-05-24,billing
+C13590,2024-05-25,store complaint
+C03703,2024-05-25,late delivery
+C12168,2024-05-25,substitution
+C03358,2024-05-25,store complaint
+C09498,2024-05-25,billing
+C07018,2024-05-25,substitution
+C11705,2024-05-25,store complaint
+C02934,2024-05-25,billing
+C09306,2024-05-25,substitution
+C02455,2024-05-25,missing items
+C06943,2024-05-25,billing
+C12953,2024-05-25,late delivery
+C12481,2024-05-25,late delivery
+C12431,2024-05-26,late delivery
+C03084,2024-05-26,substitution
+C12125,2024-05-26,missing items
+C07184,2024-05-26,store complaint
+C02438,2024-05-26,store complaint
+C10608,2024-05-26,missing items
+C00187,2024-05-27,late delivery
+C02727,2024-05-27,substitution
+C10096,2024-05-27,billing
+C13506,2024-05-27,missing items
+C12513,2024-05-27,substitution
+C14824,2024-05-27,late delivery
+C01727,2024-05-27,late delivery
+C13717,2024-05-27,substitution
+C07249,2024-05-27,late delivery
+C13222,2024-05-27,missing items
+C01869,2024-05-28,billing
+C09849,2024-05-28,late delivery
+C14038,2024-05-28,late delivery
+C10222,2024-05-28,store complaint
+C05922,2024-05-29,missing items
+C02370,2024-05-29,store complaint
+C14016,2024-05-29,substitution
+C05477,2024-05-29,missing items
+C06510,2024-05-29,substitution
+C02016,2024-05-29,late delivery
+C07931,2024-05-29,late delivery
+C11885,2024-05-29,missing items
+C02118,2024-05-29,late delivery
+C00513,2024-05-29,missing items
+C04721,2024-05-30,missing items
+C04217,2024-05-30,missing items
+C00271,2024-05-30,substitution
+C01782,2024-05-30,missing items
+C09630,2024-05-30,substitution
+C00803,2024-05-30,missing items
+C07138,2024-05-30,missing items
+C07213,2024-05-30,late delivery
+C05710,2024-05-30,substitution
+C10460,2024-05-30,substitution
+C13520,2024-05-30,late delivery
+C14268,2024-05-30,missing items
+C08451,2024-05-30,store complaint
+C08460,2024-05-31,store complaint
+C12575,2024-05-31,missing items
+C05633,2024-05-31,substitution
+C08384,2024-05-31,missing items
+C00818,2024-05-31,substitution
+C04683,2024-05-31,substitution
+C07646,2024-05-31,billing
+C04230,2024-05-31,late delivery
+C09537,2024-05-31,late delivery
+C08237,2024-05-31,store complaint
+C10303,2024-06-01,substitution
+C00678,2024-06-01,billing
+C05534,2024-06-01,late delivery
+C06607,2024-06-01,late delivery
+C00442,2024-06-01,billing
+C00433,2024-06-01,billing
+C08919,2024-06-01,store complaint
+C06209,2024-06-01,substitution
+C03444,2024-06-01,billing
+C02208,2024-06-01,missing items
+C01907,2024-06-02,missing items
+C08594,2024-06-02,substitution
+C00548,2024-06-02,missing items
+C05774,2024-06-02,billing
+C08420,2024-06-02,billing
+C07784,2024-06-02,missing items
+C02422,2024-06-02,late delivery
+C07525,2024-06-02,store complaint
+C01037,2024-06-02,late delivery
+C13499,2024-06-02,late delivery
+C02580,2024-06-02,late delivery
+C04020,2024-06-03,substitution
+C03829,2024-06-03,late delivery
+C03823,2024-06-03,late delivery
+C08482,2024-06-03,substitution
+C05731,2024-06-03,late delivery
+C03625,2024-06-03,late delivery
+C00365,2024-06-03,missing items
+C12700,2024-06-03,late delivery
+C03405,2024-06-03,late delivery
+C01462,2024-06-03,missing items
+C04136,2024-06-03,store complaint
+C07596,2024-06-03,late delivery
+C09078,2024-06-03,store complaint
+C04073,2024-06-04,store complaint
+C08678,2024-06-04,late delivery
+C01603,2024-06-04,late delivery
+C04908,2024-06-04,missing items
+C08443,2024-06-04,substitution
+C01157,2024-06-04,billing
+C11895,2024-06-04,substitution
+C07164,2024-06-04,missing items
+C09644,2024-06-04,store complaint
+C08829,2024-06-04,store complaint
+C08612,2024-06-04,late delivery
+C10536,2024-06-04,late delivery
+C01582,2024-06-05,late delivery
+C12313,2024-06-05,missing items
+C09676,2024-06-05,substitution
+C08500,2024-06-05,late delivery
+C00159,2024-06-05,store complaint
+C02192,2024-06-05,substitution
+C04207,2024-06-05,billing
+C06297,2024-06-05,late delivery
+C01330,2024-06-05,late delivery
+C00203,2024-06-05,substitution
+C01519,2024-06-06,billing
+C05932,2024-06-06,substitution
+C10001,2024-06-06,billing
+C01199,2024-06-06,store complaint
+C11261,2024-06-06,substitution
+C07101,2024-06-06,substitution
+C09844,2024-06-06,substitution
+C13590,2024-06-06,missing items
+C03003,2024-06-06,store complaint
+C14059,2024-06-06,store complaint
+C14851,2024-06-06,late delivery
+C07824,2024-06-06,missing items
+C14281,2024-06-06,store complaint
+C09305,2024-06-07,billing
+C08406,2024-06-07,late delivery
+C09739,2024-06-07,store complaint
+C10062,2024-06-07,missing items
+C05624,2024-06-07,missing items
+C06956,2024-06-07,billing
+C01976,2024-06-07,late delivery
+C03886,2024-06-08,late delivery
+C03771,2024-06-08,store complaint
+C01520,2024-06-08,missing items
+C04985,2024-06-08,late delivery
+C00527,2024-06-08,missing items
+C03983,2024-06-08,substitution
+C07060,2024-06-08,late delivery
+C11976,2024-06-08,missing items
+C04623,2024-06-08,missing items
+C12988,2024-06-08,store complaint
+C04458,2024-06-09,store complaint
+C01960,2024-06-09,billing
+C13654,2024-06-09,late delivery
+C09227,2024-06-09,missing items
+C07184,2024-06-09,missing items
+C12468,2024-06-09,late delivery
+C10913,2024-06-09,store complaint
+C01867,2024-06-09,substitution
+C01137,2024-06-09,billing
+C13473,2024-06-10,missing items
+C04979,2024-06-10,billing
+C14287,2024-06-10,missing items
+C06100,2024-06-10,late delivery
+C02048,2024-06-10,missing items
+C11937,2024-06-10,substitution
+C01443,2024-06-11,billing
+C10895,2024-06-11,late delivery
+C14963,2024-06-11,substitution
+C02159,2024-06-11,late delivery
+C13210,2024-06-11,substitution
+C09970,2024-06-11,late delivery
+C13413,2024-06-11,substitution
+C13345,2024-06-11,late delivery
+C03739,2024-06-11,substitution
+C02409,2024-06-12,late delivery
+C06129,2024-06-12,late delivery
+C00114,2024-06-12,store complaint
+C06706,2024-06-12,substitution
+C09294,2024-06-12,late delivery
+C03046,2024-06-12,missing items
+C00830,2024-06-12,late delivery
+C03056,2024-06-12,substitution
+C05086,2024-06-12,late delivery
+C05844,2024-06-12,late delivery
+C03027,2024-06-12,missing items
+C06539,2024-06-12,substitution
+C06066,2024-06-12,missing items
+C02899,2024-06-13,late delivery
+C05444,2024-06-13,late delivery
+C09171,2024-06-13,billing
+C10464,2024-06-13,substitution
+C02176,2024-06-13,billing
+C02223,2024-06-13,billing
+C10919,2024-06-13,late delivery
+C13531,2024-06-13,missing items
+C12829,2024-06-13,missing items
+C06493,2024-06-14,late delivery
+C04708,2024-06-14,missing items
+C12939,2024-06-14,late delivery
+C00328,2024-06-14,missing items
+C05286,2024-06-14,missing items
+C12511,2024-06-14,late delivery
+C06995,2024-06-14,late delivery
+C12028,2024-06-14,missing items
+C08614,2024-06-14,substitution
+C02408,2024-06-15,late delivery
+C03304,2024-06-15,late delivery
+C11561,2024-06-15,missing items
+C04603,2024-06-15,substitution
+C06738,2024-06-15,missing items
+C08611,2024-06-16,late delivery
+C00270,2024-06-16,missing items
+C09417,2024-06-16,late delivery
+C00875,2024-06-16,late delivery
+C09653,2024-06-16,substitution
+C08687,2024-06-16,late delivery
+C08991,2024-06-16,substitution
+C07726,2024-06-16,missing items
+C14324,2024-06-16,late delivery
+C11418,2024-06-17,missing items
+C14309,2024-06-17,store complaint
+C07276,2024-06-17,late delivery
+C09102,2024-06-17,late delivery
+C06971,2024-06-17,billing
+C14640,2024-06-17,substitution
+C02223,2024-06-17,substitution
+C12027,2024-06-18,store complaint
+C03195,2024-06-18,late delivery
+C01978,2024-06-18,billing
+C03391,2024-06-18,store complaint
+C09351,2024-06-18,missing items
+C14053,2024-06-18,store complaint
+C01686,2024-06-18,substitution
+C07092,2024-06-18,missing items
+C14500,2024-06-18,missing items
+C11885,2024-06-18,substitution
+C06172,2024-06-18,substitution
+C10378,2024-06-19,substitution
+C04838,2024-06-19,store complaint
+C14430,2024-06-19,missing items
+C06519,2024-06-19,substitution
+C08532,2024-06-19,substitution
+C07210,2024-06-19,billing
+C03028,2024-06-19,late delivery
+C09504,2024-06-19,late delivery
+C11795,2024-06-19,substitution
+C02940,2024-06-20,substitution
+C05766,2024-06-20,substitution
+C14851,2024-06-20,substitution
+C07712,2024-06-20,missing items
+C00007,2024-06-20,late delivery
+C10257,2024-06-20,store complaint
+C02824,2024-06-20,late delivery
+C11379,2024-06-20,store complaint
+C01997,2024-06-21,substitution
+C07946,2024-06-21,late delivery
+C14564,2024-06-21,missing items
+C08214,2024-06-21,late delivery
+C00705,2024-06-21,substitution
+C06096,2024-06-21,substitution
+C14606,2024-06-21,substitution
+C09116,2024-06-21,substitution
+C02028,2024-06-21,substitution
+C04846,2024-06-21,missing items
+C13677,2024-06-22,missing items
+C07518,2024-06-22,substitution
+C13068,2024-06-22,substitution
+C13138,2024-06-22,late delivery
+C05484,2024-06-22,late delivery
+C13010,2024-06-22,missing items
+C06119,2024-06-22,substitution
+C14701,2024-06-22,store complaint
+C07695,2024-06-22,billing
+C05269,2024-06-22,substitution
+C03461,2024-06-23,store complaint
+C09202,2024-06-23,missing items
+C09199,2024-06-23,missing items
+C10061,2024-06-23,billing
+C05161,2024-06-23,substitution
+C14225,2024-06-23,substitution
+C07232,2024-06-23,missing items
+C02104,2024-06-24,substitution
+C12883,2024-06-24,late delivery
+C04863,2024-06-24,missing items
+C13677,2024-06-24,late delivery
+C05947,2024-06-24,late delivery
+C01930,2024-06-24,missing items
+C05867,2024-06-24,late delivery
+C10929,2024-06-25,store complaint
+C06077,2024-06-25,late delivery
+C13438,2024-06-25,store complaint
+C13276,2024-06-25,missing items
+C02201,2024-06-25,store complaint
+C01680,2024-06-25,substitution
+C10387,2024-06-25,missing items
+C08753,2024-06-25,missing items
+C00408,2024-06-25,late delivery
+C10615,2024-06-25,substitution
+C09132,2024-06-26,late delivery
+C01495,2024-06-26,late delivery
+C02949,2024-06-26,store complaint
+C07593,2024-06-26,substitution
+C07359,2024-06-26,missing items
+C08188,2024-06-26,late delivery
+C02929,2024-06-26,missing items
+C11008,2024-06-26,substitution
+C00257,2024-06-26,substitution
+C13565,2024-06-26,billing
+C08088,2024-06-26,late delivery
+C10970,2024-06-26,substitution
+C03225,2024-06-26,store complaint
+C09185,2024-06-27,missing items
+C01012,2024-06-27,billing
+C09123,2024-06-27,late delivery
+C03028,2024-06-27,store complaint
+C11242,2024-06-27,missing items
+C00750,2024-06-27,billing
+C02295,2024-06-27,substitution
+C07596,2024-06-28,substitution
+C05007,2024-06-28,substitution
+C07939,2024-06-28,missing items
+C00620,2024-06-28,missing items
+C10958,2024-06-28,store complaint
+C10186,2024-06-28,late delivery
+C07645,2024-06-28,store complaint
+C11369,2024-06-28,missing items
+C05894,2024-06-29,missing items
+C06748,2024-06-29,billing
+C07294,2024-06-29,billing
+C05127,2024-06-29,store complaint
+C01432,2024-06-30,store complaint
+C12571,2024-06-30,substitution
+C14909,2024-06-30,missing items
+C09331,2024-06-30,store complaint
+C04257,2024-06-30,late delivery
+C11098,2024-06-30,billing
+C10802,2024-06-30,billing
+C06062,2024-06-30,billing
+C07953,2024-06-30,late delivery
+C14453,2024-06-30,late delivery
+C08015,2024-06-30,late delivery
+C13342,2024-07-01,substitution
+C06900,2024-07-01,late delivery
+C01808,2024-07-01,late delivery
+C08104,2024-07-01,missing items
+C02236,2024-07-01,billing
+C07565,2024-07-01,missing items
+C03044,2024-07-01,missing items
+C09375,2024-07-01,store complaint
+C09444,2024-07-01,missing items
+C09764,2024-07-01,billing
+C02878,2024-07-01,late delivery
+C12189,2024-07-01,substitution
+C12644,2024-07-01,substitution
+C06301,2024-07-02,late delivery
+C09694,2024-07-02,late delivery
+C09524,2024-07-02,substitution
+C03687,2024-07-02,late delivery
+C09238,2024-07-02,late delivery
+C13669,2024-07-02,late delivery
+C06248,2024-07-02,missing items
+C00938,2024-07-02,late delivery
+C14404,2024-07-02,late delivery
+C04461,2024-07-03,substitution
+C09139,2024-07-03,billing
+C10947,2024-07-03,late delivery
+C04179,2024-07-03,late delivery
+C13165,2024-07-03,store complaint
+C14780,2024-07-03,substitution
+C10339,2024-07-03,store complaint
+C06197,2024-07-04,store complaint
+C02337,2024-07-04,substitution
+C03877,2024-07-04,store complaint
+C02939,2024-07-04,missing items
+C07328,2024-07-05,substitution
+C00911,2024-07-05,missing items
+C01967,2024-07-05,substitution
+C00568,2024-07-05,missing items
+C08288,2024-07-05,missing items
+C09721,2024-07-05,missing items
+C14753,2024-07-05,late delivery
+C12065,2024-07-05,store complaint
+C02084,2024-07-05,substitution
+C05375,2024-07-06,store complaint
+C11327,2024-07-06,substitution
+C01100,2024-07-06,billing
+C12079,2024-07-06,late delivery
+C06103,2024-07-06,billing
+C07362,2024-07-06,missing items
+C07503,2024-07-06,substitution
+C11236,2024-07-07,billing
+C05088,2024-07-07,missing items
+C10433,2024-07-07,store complaint
+C07335,2024-07-07,store complaint
+C08602,2024-07-07,missing items
+C09066,2024-07-07,substitution
+C10314,2024-07-07,late delivery
+C04775,2024-07-07,substitution
+C12907,2024-07-07,billing
+C13501,2024-07-07,late delivery
+C09196,2024-07-07,late delivery
+C13932,2024-07-07,substitution
+C12760,2024-07-07,missing items
+C12829,2024-07-07,substitution
+C06758,2024-07-07,missing items
+C11555,2024-07-07,store complaint
+C07162,2024-07-07,late delivery
+C00660,2024-07-07,store complaint
+C08618,2024-07-07,store complaint
+C10703,2024-07-07,missing items
+C01869,2024-07-07,store complaint
+C02166,2024-07-08,missing items
+C05247,2024-07-08,late delivery
+C13347,2024-07-08,billing
+C09998,2024-07-08,store complaint
+C09957,2024-07-08,missing items
+C08667,2024-07-08,late delivery
+C04839,2024-07-08,substitution
+C06924,2024-07-08,billing
+C08273,2024-07-08,missing items
+C00176,2024-07-08,missing items
+C11789,2024-07-08,store complaint
+C01539,2024-07-08,substitution
+C09138,2024-07-08,missing items
+C00914,2024-07-08,late delivery
+C00860,2024-07-09,store complaint
+C09190,2024-07-09,late delivery
+C03602,2024-07-09,billing
+C04867,2024-07-09,billing
+C07161,2024-07-09,store complaint
+C06353,2024-07-09,substitution
+C08802,2024-07-09,substitution
+C02037,2024-07-09,missing items
+C07429,2024-07-09,missing items
+C05463,2024-07-10,missing items
+C07162,2024-07-10,late delivery
+C05765,2024-07-10,billing
+C00241,2024-07-10,missing items
+C00050,2024-07-10,store complaint
+C09741,2024-07-10,substitution
+C14196,2024-07-11,missing items
+C00522,2024-07-11,substitution
+C04597,2024-07-11,store complaint
+C06553,2024-07-11,billing
+C12994,2024-07-11,late delivery
+C09157,2024-07-11,late delivery
+C14341,2024-07-11,store complaint
+C00557,2024-07-11,missing items
+C14959,2024-07-11,late delivery
+C01474,2024-07-11,late delivery
+C05938,2024-07-11,store complaint
+C06810,2024-07-11,store complaint
+C05094,2024-07-12,late delivery
+C01902,2024-07-12,late delivery
+C09567,2024-07-12,late delivery
+C05947,2024-07-12,billing
+C06500,2024-07-12,late delivery
+C08206,2024-07-13,missing items
+C00094,2024-07-13,missing items
+C01940,2024-07-13,store complaint
+C13661,2024-07-14,store complaint
+C09561,2024-07-14,late delivery
+C12055,2024-07-14,missing items
+C06260,2024-07-14,late delivery
+C09562,2024-07-14,missing items
+C04695,2024-07-14,late delivery
+C02677,2024-07-14,store complaint
+C02906,2024-07-14,late delivery
+C06011,2024-07-14,late delivery
+C05843,2024-07-15,missing items
+C10522,2024-07-15,billing
+C06416,2024-07-15,substitution
+C13806,2024-07-15,store complaint
+C14153,2024-07-16,missing items
+C01658,2024-07-16,substitution
+C12431,2024-07-16,late delivery
+C14205,2024-07-16,missing items
+C04176,2024-07-16,missing items
+C12020,2024-07-16,store complaint
+C11849,2024-07-16,billing
+C04464,2024-07-16,missing items
+C09261,2024-07-16,substitution
+C00805,2024-07-16,billing
+C04227,2024-07-16,billing
+C07000,2024-07-16,store complaint
+C09674,2024-07-16,store complaint
+C05959,2024-07-16,store complaint
+C03777,2024-07-17,late delivery
+C00122,2024-07-17,billing
+C03458,2024-07-17,store complaint
+C07424,2024-07-17,missing items
+C07840,2024-07-17,late delivery
+C11048,2024-07-17,late delivery
+C12248,2024-07-17,missing items
+C01552,2024-07-17,missing items
+C08624,2024-07-17,substitution
+C10031,2024-07-18,late delivery
+C13609,2024-07-18,store complaint
+C03432,2024-07-18,store complaint
+C04722,2024-07-18,billing
+C07427,2024-07-18,substitution
+C02265,2024-07-18,substitution
+C12935,2024-07-18,late delivery
+C10857,2024-07-18,late delivery
+C05775,2024-07-19,store complaint
+C03958,2024-07-19,late delivery
+C00878,2024-07-19,store complaint
+C02358,2024-07-20,substitution
+C07929,2024-07-20,substitution
+C14026,2024-07-20,substitution
+C01626,2024-07-20,late delivery
+C04801,2024-07-20,missing items
+C09000,2024-07-20,late delivery
+C00872,2024-07-21,store complaint
+C05025,2024-07-21,substitution
+C05718,2024-07-21,missing items
+C00569,2024-07-22,missing items
+C08016,2024-07-22,substitution
+C07294,2024-07-22,missing items
+C12637,2024-07-22,missing items
+C14941,2024-07-22,substitution
+C13910,2024-07-22,substitution
+C08360,2024-07-22,substitution
+C12432,2024-07-22,late delivery
+C02611,2024-07-22,billing
+C07089,2024-07-22,substitution
+C09172,2024-07-22,late delivery
+C02509,2024-07-22,missing items
+C12652,2024-07-22,missing items
+C07779,2024-07-23,billing
+C06069,2024-07-23,missing items
+C13273,2024-07-23,missing items
+C03528,2024-07-23,store complaint
+C02540,2024-07-23,late delivery
+C01522,2024-07-23,missing items
+C05153,2024-07-23,billing
+C12983,2024-07-23,substitution
+C03062,2024-07-24,substitution
+C04025,2024-07-24,late delivery
+C01847,2024-07-24,billing
+C03846,2024-07-24,missing items
+C09655,2024-07-24,store complaint
+C09710,2024-07-24,late delivery
+C03383,2024-07-24,substitution
+C07817,2024-07-24,late delivery
+C04104,2024-07-24,substitution
+C07031,2024-07-24,store complaint
+C05717,2024-07-25,store complaint
+C05296,2024-07-25,missing items
+C03750,2024-07-25,substitution
+C06470,2024-07-25,substitution
+C05687,2024-07-25,substitution
+C04146,2024-07-25,missing items
+C05804,2024-07-25,missing items
+C08600,2024-07-26,missing items
+C04374,2024-07-26,missing items
+C09347,2024-07-26,late delivery
+C08971,2024-07-26,late delivery
+C02802,2024-07-26,store complaint
+C00951,2024-07-26,late delivery
+C12417,2024-07-26,billing
+C04667,2024-07-26,late delivery
+C12574,2024-07-27,substitution
+C02500,2024-07-27,late delivery
+C07582,2024-07-27,store complaint
+C11978,2024-07-27,missing items
+C10563,2024-07-27,late delivery
+C06287,2024-07-27,late delivery
+C10419,2024-07-27,late delivery
+C02014,2024-07-27,late delivery
+C13535,2024-07-27,billing
+C01332,2024-07-27,store complaint
+C07340,2024-07-27,missing items
+C10118,2024-07-27,store complaint
+C14598,2024-07-27,missing items
+C10456,2024-07-28,missing items
+C02334,2024-07-28,late delivery
+C01256,2024-07-28,missing items
+C03077,2024-07-28,billing
+C08393,2024-07-28,late delivery
+C07030,2024-07-28,substitution
+C11218,2024-07-28,substitution
+C14873,2024-07-28,missing items
+C01147,2024-07-28,missing items
+C09163,2024-07-28,late delivery
+C09792,2024-07-29,store complaint
+C11159,2024-07-29,store complaint
+C00501,2024-07-29,late delivery
+C11879,2024-07-29,billing
+C07412,2024-07-29,late delivery
+C01801,2024-07-29,late delivery
+C13311,2024-07-29,billing
+C13146,2024-07-29,missing items
+C07261,2024-07-29,store complaint
+C00234,2024-07-29,late delivery
+C12036,2024-07-30,late delivery
+C00728,2024-07-30,missing items
+C10471,2024-07-30,substitution
+C05030,2024-07-30,missing items
+C07816,2024-07-30,late delivery
+C08676,2024-07-30,missing items
+C01962,2024-07-30,late delivery
+C12295,2024-07-30,missing items
+C13265,2024-07-30,billing
+C02184,2024-07-30,store complaint
+C11439,2024-07-30,billing
+C12384,2024-07-31,store complaint
+C06072,2024-07-31,substitution
+C14895,2024-07-31,late delivery
+C13940,2024-07-31,late delivery
+C10119,2024-07-31,billing
+C06458,2024-07-31,store complaint
+C03355,2024-08-01,store complaint
+C11856,2024-08-01,late delivery
+C14669,2024-08-01,missing items
+C08281,2024-08-01,substitution
+C00514,2024-08-01,billing
+C10731,2024-08-01,missing items
+C06509,2024-08-01,missing items
+C00004,2024-08-01,substitution
+C05248,2024-08-01,billing
+C07453,2024-08-01,missing items
+C07874,2024-08-01,missing items
+C07739,2024-08-01,store complaint
+C09929,2024-08-01,missing items
+C00975,2024-08-01,substitution
+C00040,2024-08-01,billing
+C05633,2024-08-01,store complaint
+C02869,2024-08-01,late delivery
+C00628,2024-08-01,missing items
